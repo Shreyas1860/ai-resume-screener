@@ -139,6 +139,6 @@ Feel free to use, modify, and share it for learning or demo purposes.
 
 ## 👨‍💻 Author
 
-**Ninni**  
+**SHREYAS BS**  
 AI | NLP | Software Developer  
-🔗 [GitHub](https://github.com/YOUR-USERNAME)
+🔗 [GitHub](https://github.com/Shreyas1860)
